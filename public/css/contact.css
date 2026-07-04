@@ -1,0 +1,344 @@
+.contact-banner{
+    position:relative;
+    padding:150px 0 120px;
+    background:url('../images/about-banner.jpg') center center/cover no-repeat;
+    overflow:hidden;
+}
+
+.contact-banner::before{
+    content:"";
+    position:absolute;
+    inset:0;
+    background:rgba(15,76,129,.78);
+}
+
+.contact-banner .container{
+    position:relative;
+    z-index:2;
+}
+
+.contact-breadcrumb{
+    display:inline-flex;
+    align-items:center;
+    gap:10px;
+    padding:10px 20px;
+    margin-bottom:30px;
+    border-radius:50px;
+    background:rgba(255,255,255,.15);
+    backdrop-filter:blur(10px);
+}
+
+.contact-breadcrumb a{
+    color:#ffffff;
+    text-decoration:none;
+    font-weight:500;
+}
+
+.contact-breadcrumb span{
+    color:#ffffff;
+    opacity:.85;
+}
+
+.contact-banner h1{
+    color:#ffffff;
+    font-size:58px;
+    font-weight:700;
+    margin-bottom:20px;
+}
+
+.contact-banner p{
+    color:rgba(255,255,255,.9);
+    max-width:650px;
+    font-size:17px;
+    line-height:1.8;
+}
+
+@media(max-width:992px){
+.contact-banner{
+    padding:130px 0 100px;
+}
+
+.contact-banner h1{
+    font-size:44px;
+    }
+}
+
+@media(max-width:768px){
+
+.contact-banner{
+    text-align:center;
+    padding:120px 0 90px;
+}
+
+.contact-banner h1{
+    font-size:34px;
+}
+
+.contact-banner p{
+    font-size:15px;
+}
+
+.contact-breadcrumb{
+    justify-content:center;
+}
+
+}
+
+/* ===========================================================
+   CONTACT CONTENT
+=========================================================== */
+
+.contact-section{
+
+    padding:100px 0;
+
+    background:#F8FAFC;
+
+}
+
+.contact-info{
+
+    background:#ffffff;
+
+    padding:40px;
+
+    border-radius:24px;
+
+    height:100%;
+
+    box-shadow:0 15px 35px rgba(0,0,0,.08);
+
+}
+
+.contact-info h2{
+
+    font-size:34px;
+
+    font-weight:700;
+
+    margin-bottom:15px;
+
+    color:var(--dark);
+
+}
+
+.contact-info>p{
+
+    color:var(--gray);
+
+    line-height:1.8;
+
+    margin-bottom:35px;
+
+}
+
+.contact-item{
+
+    display:flex;
+
+    align-items:flex-start;
+
+    gap:18px;
+
+    margin-bottom:30px;
+
+}
+
+.contact-icon{
+
+    width:60px;
+
+    height:60px;
+
+    border-radius:18px;
+
+    background:#EEF7FF;
+
+    color:var(--primary);
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    font-size:24px;
+
+    flex-shrink:0;
+
+}
+
+.contact-text h5{
+
+    font-size:20px;
+
+    margin-bottom:8px;
+
+    color:var(--dark);
+
+    font-weight:600;
+
+}
+
+.contact-text p{
+
+    margin:0;
+
+    color:var(--gray);
+
+    line-height:1.7;
+
+}
+
+/* FORM */
+
+.contact-form{
+
+    background:#ffffff;
+
+    padding:40px;
+
+    border-radius:24px;
+
+    box-shadow:0 15px 35px rgba(0,0,0,.08);
+
+}
+
+.contact-form h2{
+
+    font-size:34px;
+
+    font-weight:700;
+
+    margin-bottom:15px;
+
+    color:var(--dark);
+
+}
+
+.contact-form p{
+
+    color:var(--gray);
+
+    margin-bottom:30px;
+
+}
+
+.contact-form .form-control,
+
+.contact-form .form-select{
+
+    height:55px;
+
+    border-radius:14px;
+
+    border:1px solid #d9d9d9;
+
+    box-shadow:none;
+
+}
+
+.contact-form textarea{
+
+    min-height:170px;
+
+    resize:none;
+
+    border-radius:14px;
+
+}
+
+.contact-form .btn{
+
+    width:100%;
+
+    padding:15px;
+
+    border-radius:14px;
+
+    font-weight:600;
+
+}
+
+@media(max-width:992px){
+
+.contact-info{
+
+    margin-bottom:35px;
+
+}
+
+}
+
+@media(max-width:768px){
+
+.contact-section{
+
+    padding:80px 0;
+
+}
+
+.contact-info,
+
+.contact-form{
+
+    padding:30px;
+
+}
+
+.contact-info h2,
+
+.contact-form h2{
+
+    font-size:28px;
+
+}
+
+}
+
+/* ===========================================================
+   GOOGLE MAP
+=========================================================== */
+
+.contact-map{
+
+    padding:100px 0;
+
+    background:#ffffff;
+
+}
+
+.map-wrapper{
+
+    overflow:hidden;
+
+    border-radius:24px;
+
+    box-shadow:0 15px 35px rgba(0,0,0,.10);
+
+}
+
+.map-wrapper iframe{
+
+    width:100%;
+
+    height:500px;
+
+    border:0;
+
+    display:block;
+
+}
+
+@media(max-width:768px){
+
+.contact-map{
+
+    padding:80px 0;
+}
+
+.map-wrapper iframe{
+    height:350px;
+    }
+}
+

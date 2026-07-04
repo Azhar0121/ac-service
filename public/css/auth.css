@@ -1,0 +1,133 @@
+.auth-section {
+    min-height: calc(100vh - 170px);
+    display: flex;
+    align-items: center;
+    padding: 80px 0;
+    background: linear-gradient(135deg, #f8fbff 0%, #eef4ff 100%);
+}
+
+.auth-card {
+    border: none;
+    border-radius: 24px;
+    overflow: hidden;
+    box-shadow: 0 20px 55px rgba(15, 76, 129, 0.14);
+}
+
+.auth-left {
+    background: linear-gradient(135deg, #0f4c81, #2563eb);
+    color: #fff;
+    padding: 60px 45px;
+    height: 100%;
+}
+
+.auth-badge {
+    display: inline-block;
+    padding: 8px 14px;
+    border-radius: 999px;
+    background: rgba(255, 255, 255, .18);
+    font-size: .8rem;
+    font-weight: 600;
+    margin-bottom: 18px;
+    letter-spacing: .03em;
+}
+
+.auth-left h2 {
+    font-weight: 700;
+    margin-bottom: 16px;
+}
+
+.auth-left p {
+    color: #fff;
+    opacity: .95;
+    line-height: 1.7;
+}
+
+.auth-benefits {
+    list-style: none;
+    padding: 0;
+    margin: 24px 0 0;
+}
+
+.auth-benefits li {
+    margin-bottom: 10px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.auth-right {
+    padding: 42px 40px;
+    background: #fff;
+}
+
+.auth-title {
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+.auth-subtitle {
+    color: #6c757d;
+    margin-bottom: 24px;
+}
+
+.form-label {
+    font-weight: 600;
+    color: #1f2937;
+}
+
+.form-control {
+    border-radius: 12px;
+    padding: 12px 14px;
+    border-color: #dbe4f0;
+}
+
+.form-control:focus {
+    border-color: #2563eb;
+    box-shadow: 0 0 0 .2rem rgba(37, 99, 235, .15);
+}
+
+.input-group .form-control {
+    border-right: 0;
+}
+
+.password-toggle {
+    cursor: pointer;
+    border-radius: 0 12px 12px 0;
+}
+
+.btn-primary {
+    border: none;
+    border-radius: 12px;
+    padding: 12px 16px;
+    font-weight: 600;
+    background: linear-gradient(135deg, #2563eb, #0f4c81);
+}
+
+.btn-primary:hover {
+    background: linear-gradient(135deg, #1d4ed8, #0b3b6f);
+}
+
+.auth-link {
+    color: #2563eb;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.auth-link:hover {
+    text-decoration: underline;
+}
+
+.alert {
+    border-radius: 14px;
+}
+
+@media(max-width:991px) {
+    .auth-left {
+        display: block;
+        padding: 30px 24px;
+    }
+
+    .auth-right {
+        padding: 30px 24px;
+    }
+}

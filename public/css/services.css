@@ -1,0 +1,210 @@
+/*SERVICES BANNER*/
+
+.services-banner{
+    position:relative;
+    padding:150px 0 120px;
+    background:url('../images/service1.jpg') center center/cover no-repeat;
+    overflow:hidden;
+}
+
+.services-banner::before{
+    content:"";
+    position:absolute;
+    inset:0;
+    background:rgba(15,76,129,.78);
+}
+
+.services-banner .container{
+    position:relative;
+    z-index:2;
+}
+
+.services-breadcrumb{
+    display:inline-flex;
+    align-items:center;
+    gap:10px;
+    padding:10px 20px;
+    margin-bottom:30px;
+    border-radius:50px;
+    background:rgba(255,255,255,.15);
+    backdrop-filter:blur(10px);
+}
+
+.services-breadcrumb a{
+    color:#ffffff;
+    text-decoration:none;
+    font-weight:500;
+}
+
+.services-breadcrumb span{
+    color:#ffffff;
+    opacity:.85;
+}
+
+.services-banner h1{
+    color:#ffffff;
+    font-size:58px;
+    font-weight:700;
+    margin-bottom:20px;
+}
+
+.services-banner p{
+    color:rgba(255,255,255,.9);
+    max-width:650px;
+    font-size:17px;
+    line-height:1.8;
+}
+
+@media(max-width:992px){
+.services-banner{
+    padding:130px 0 100px;
+}
+
+.services-banner h1{
+    font-size:44px;
+}
+}
+
+@media(max-width:768px){
+.services-banner{
+    text-align:center;
+    padding:120px 0 90px;
+}
+
+.services-banner h1{
+    font-size:34px;
+}
+.services-banner p{
+    font-size:15px;
+}
+.services-breadcrumb{
+    justify-content:center;
+}
+}
+
+/*SERVICES LIST*/
+
+.services-list{
+    padding:100px 0;
+    background:#F8FAFC;
+}
+
+.service-card-page{
+    background:#ffffff;
+    border-radius:22px;
+    overflow:hidden;
+    box-shadow:0 12px 35px rgba(0,0,0,.08);
+    transition:.35s;
+    height:100%;
+}
+
+.service-card-page:hover{
+    transform:translateY(-10px);
+    box-shadow:0 20px 45px rgba(0,0,0,.15);
+}
+
+.service-card-page img{
+    width:100%;
+    height:230px;
+    object-fit:cover;
+}
+
+.service-card-body{
+    padding:28px;
+}
+
+.service-card-body h4{
+    font-size:24px;
+    font-weight:700;
+    color:var(--dark);
+    margin-bottom:15px;
+}
+
+.service-card-body p{
+    color:var(--gray);
+    line-height:1.8;
+    margin-bottom:20px;
+}
+
+.service-price{
+    color:var(--primary);
+    font-size:22px;
+    font-weight:700;
+    margin-bottom:20px;
+}
+
+.service-card-body .btn{
+    width:100%;
+}
+
+@media(max-width:768px){
+.services-list{
+    padding:80px 0;
+}
+
+.service-card-body{
+    padding:22px;
+}
+
+.service-card-body h4{
+    font-size:22px;
+}
+}
+
+/* FAQ*/
+
+.faq-section{
+    padding:100px 0;
+    background:#ffffff;
+
+}
+
+.faq-wrapper{
+    max-width:900px;
+    margin:auto;
+
+}
+
+.accordion-item{
+    border:none;
+    border-radius:18px !important;
+    overflow:hidden;
+    margin-bottom:18px;
+    box-shadow:0 10px 30px rgba(0,0,0,.08);
+}
+
+.accordion-button{
+    font-weight:600;
+    font-size:18px;
+    color:var(--dark);
+    padding:22px 25px;
+    background:#ffffff
+
+}
+
+.accordion-button:not(.collapsed){
+    background:#EEF7FF;
+    color:var(--primary);
+    box-shadow:none;
+}
+
+.accordion-button:focus{
+    box-shadow:none;
+}
+
+.accordion-body{
+    color:var(--gray);
+    line-height:1.9;
+    padding:20px 25px 30px;
+}
+
+@media(max-width:768px){
+.faq-section{
+    padding:80px 0;
+}
+
+.accordion-button{
+    font-size:16px;
+}
+}
+
